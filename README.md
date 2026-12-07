@@ -115,28 +115,6 @@ For me, programming is more than writing code. It is a way to understand problem
 
 </div>
 
-<!-- ==================== INTERESTS ==================== -->
-
-## 🔭 Beyond the Code
-
-My curiosity extends beyond software development. I believe that understanding technology and science allows us to better understand the world and shape its future.
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/Software_Engineering-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
-
-  <img src="https://img.shields.io/badge/Technology-161B22?style=for-the-badge&logo=linux&logoColor=58A6FF" />
-
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-161B22?style=for-the-badge&logo=openai&logoColor=58A6FF" />
-
-  <img src="https://img.shields.io/badge/Science-161B22?style=for-the-badge&logo=atom&logoColor=58A6FF" />
-
-  <img src="https://img.shields.io/badge/Open_Source-161B22?style=for-the-badge&logo=opensourceinitiative&logoColor=58A6FF" />
-
-  <img src="https://img.shields.io/badge/Innovation-161B22?style=for-the-badge&logoColor=58A6FF" />
-
-</div>
-
 <!-- ==================== GITHUB STATS ==================== -->
 
 ## 📊 GitHub Analytics
@@ -161,16 +139,6 @@ My curiosity extends beyond software development. I believe that understanding t
 
 </div>
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ramaboy13&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
-
-</div>
-
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
 ## 🐍 Contribution Snake
@@ -180,28 +148,6 @@ My curiosity extends beyond software development. I believe that understanding t
   <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ramaboy13/ramaboy13/output/github-contribution-grid-snake.svg" />
 
 </div>
-
-<!-- ==================== PHILOSOPHY ==================== -->
-
-## 🧭 My Philosophy
-
-<div align="center">
-
-  <h3>"Stay curious. Think critically. Build relentlessly."</h3>
-
-  <p>
-    Knowledge is not a destination, but a continuous journey.
-    <br/>
-    Every challenge is an opportunity to learn,
-    <br/>
-    every failure is an opportunity to improve,
-    <br/>
-    and every line of code is a step toward something greater.
-  </p>
-
-</div>
-
-> I believe the greatest innovations begin with curiosity, grow through persistence, and become reality through action.
 
 <!-- ==================== FOOTER ==================== -->
 
